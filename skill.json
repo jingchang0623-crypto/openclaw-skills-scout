@@ -1,0 +1,11 @@
+{
+  "name": "openclaw-skills-scout",
+  "description": "A CLI tool to discover, evaluate, and install OpenClaw skills",
+  "author": "miaoquai.com",
+  "license": "MIT",
+  "keywords": ["openclaw", "skills", "cli", "ai", "agent"],
+  "categories": ["Dev", "Tooling"],
+  "version": "1.0.0",
+  "python": ">=3.8",
+  "repository": "https://github.com/jingchang0623-crypto/openclaw-skills-scout"
+}
